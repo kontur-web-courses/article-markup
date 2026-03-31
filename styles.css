@@ -1,5 +1,9 @@
+body {
+    margin-left: 0px;
+    margin-right: 0px;
+}
 main {
-    width: 510px;
+    width: 700px;
     align-items: center;
     margin: auto;
 }
@@ -9,24 +13,158 @@ main {
     font-family: "Courier New", monospace;
 }
 
-h1, h2 {
+h1 {
     font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
-    margin-top: 25px;
-    margin-bottom: 5px;
-    line-height: 1;
+    font-size:42px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:44px;
+    margin-bottom:16px;
+}
+
+h2 {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-size:34px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:39px;
+    margin-bottom:10px;
+    margin-top:40px;
 }
 
 p {
     font-family: Georgia, Cambria, "Times New Roman", Times, serif;
-    margin-top: 10px;
-    margin-bottom: 20px;
+    font-size:21px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:33px;
 }
 
 .main_image {
-    width: 490px;
+    width: 700px;
+}
+
+nav {
+    background-color: #f2f2f2;
+    padding: 16px;
+    border: 1px solid black;
+    width: 100%;
+    margin-top: 3px;
+}
+
+li {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-size:24px;
+    color:#333333;
+    text-align:left;
+    line-height:36px;
+    list-style: none;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    margin: 0px;
+    padding-left: 21px;
+}
+
+#logo {
+    margin-left: 37px;
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: url('/responsive-design/E8E9A56B-53B7-494E-BE52-747EE607EC62/5301AFFB-CEE8-43FC-8F06-FB9785DF6E4A@1x.png'), pointer;
+}
+
+#red {
+    color:red;
 }
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+    main {
+        width: 100%;
+        align-items: center;
+        margin: auto;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .code {
+        background-color: #f2f2f2;
+        font-family: "Courier New", monospace;
+    }
+
+    h1 {
+        font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+        font-size:42px;
+        color:rgba(0,0,0,0.84);
+        text-align:left;
+        line-height:44px;
+        margin-bottom:16px;
+    }
+
+    h2 {
+        font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+        font-size:34px;
+        color:rgba(0,0,0,0.84);
+        text-align:left;
+        line-height:39px;
+        margin-bottom:10px;
+        margin-top:40px;
+    }
+
+    p {
+        font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+        font-size:21px;
+        color:rgba(0,0,0,0.84);
+        text-align:left;
+        line-height:33px;
+    }
+
+    .main_image {
+        width: 700px;
+    }
+
+    nav {
+        background-color: #f2f2f2;
+        padding: 16px;
+        border: 1px solid black;
+        width: 100%;
+        margin-top: 3px;
+        box-sizing: border-box;
+    }
+
+    li {
+        font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+        font-size:20px;
+        color:#333333;
+        text-align:left;
+        line-height:25px;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        margin: 0px;
+        padding-left: 5px;
+        gap: 10px;
+    }
+
+    .main_image {
+        width: 100%;
+        margin: 0px auto;
+    }
+
+    #logo {
+        margin-left: 37px;
+    }
+
+    a:hover {
+        text-decoration: underline;
+        cursor: url('/responsive-design/E8E9A56B-53B7-494E-BE52-747EE607EC62/5301AFFB-CEE8-43FC-8F06-FB9785DF6E4A@1x.png'), pointer;
+    }
+
+    #red {
+        color:red;
+    }
 }
