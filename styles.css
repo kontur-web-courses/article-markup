@@ -101,10 +101,89 @@ body {
 .article__image--small-gap {
     margin-top: 47px;
     margin-bottom: 37px;
-
+}
 
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+    nav {
+        padding: 14px 0 0;
+        background: #eceef3;
+        border-top: 1px solid #9f9f9f;
+        border-bottom: 1px solid #9f9f9f;
+    }
+
+    nav > img {
+        display: block;
+        width: 92px;
+        height: auto;
+        margin: 0 0 14px 39px;
+    }
+
+    nav > ul {
+        margin: 0;
+        padding: 22px 0 18px 39px;
+        background: transparent;
+        border: none;
+        width: auto;
+    }
+
+    nav > ul > li {
+        display: block;
+        list-style: none;
+        margin: 0 0 18px;
+        font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+        font-size: 26px;
+        line-height: 1.2;
+    }
+
+    nav > ul > li:last-child {
+        margin-bottom: 0;
+    }
+
+    nav > ul > li > a {
+        color: #333;
+        text-decoration: none;
+    }
+
+    nav > ul > li > a:hover {
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    nav > ul > li > a:visited {
+        color: #333;
+    }
+
+    nav > ul > li > a.active,
+    nav > ul > li > a.active:visited {
+        color: #cf000f;
+    }
+
+    .article {
+        width: auto;
+        margin: 28px 15px 60px;
+    }
+
+    .article h1 {
+        margin-bottom: 24px;
+        font-size: 35px;
+        line-height: 1.08;
+    }
+
+    .article h2 {
+        margin-top: 38px;
+        margin-bottom: 12px;
+        font-size: 28px;
+        line-height: 32px;
+    }
+
+    .article p {
+        margin-bottom: 24px;
+        font-size: 20px;
+        line-height: 31px;
+    }
+
+    .article figure,
+    .article__image--small-gap {
+        margin: 32px 0;
+    }
 }
