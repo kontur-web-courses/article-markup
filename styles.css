@@ -7,6 +7,38 @@ p {
     font-family: Georgia, Cambria, "Times New Roman", Times, serif
 }
 
+.logo {
+    width: 97px;
+    height: 64px;
+    margin: 10px 38px 10px;
+}
+
+.header {
+    background-color: #f3eeee;
+    padding: 10px 0;
+    text-align: left;
+    font-size: 20px;
+    list-style-type: none;
+    border: 1px solid black;
+}
+.header li {
+    display: inline-block;
+    margin: 0;
+}
+.header li + li {
+    margin-left: 30px;
+}
+.header li:hover{
+    text-decoration: underline;
+}
+.header .active {
+    color: red;
+}
+.header li a {
+    text-decoration: none;
+    color: black;
+}
+
 .container code {
     font-family: "Courier New", monospace;
     background-color: #f2f2f2;
