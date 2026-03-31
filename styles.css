@@ -11,7 +11,7 @@ nav > ul > li{
 }
 
 nav > ul{
-    background-color: #FAF9F8;
+    background-color: #eceef3;
     padding: 20px 38px;
     border: solid;
     border-left: none;
@@ -43,7 +43,7 @@ a:visited {
 
 body {
     margin: 0;
-    background: #eceef3;
+    background: #FAF9F8;
     color: rgba(0, 0, 0, 0.84);
 }
 
