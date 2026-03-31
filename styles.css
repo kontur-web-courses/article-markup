@@ -33,7 +33,47 @@
     margin-top:10px;
     margin-left:38px;
 }
+.text1 {
+    width: 700px;
 
+    font-family: "Lucida Grande", Bold, sans-serif;
+    font-size: 42px;
+    font-weight: bold;
+
+    color: rgba(0, 0, 0, 0.84);
+    text-align: left;
+    line-height: 44px;
+    margin: 55px auto 0;
+}
+.text2 {
+    width: 700px;
+
+    font-family: "Georgia", sans-serif;
+    font-size: 21px;
+
+    color: rgba(0, 0, 0, 0.84);
+    text-align: left;
+    line-height: 33px;
+    margin: 10px auto;
+}
+
+.text3 {
+    width: 700px;
+
+    font-family: "Lucida Grande", Bold, sans-serif;
+    font-size: 34px;
+    font-weight: bold;
+
+    color: rgba(0, 0, 0, 0.84);
+    text-align: left;
+    line-height: 39px;
+    margin: 55px auto 0;
+}
+.img {
+    width: 700px;
+    margin: 43px auto 37px;
+
+}
 
 @media (max-width: 800px) {
     .menu{
