@@ -1,8 +1,92 @@
-/* Тут пиши основные стили */
+.linklist {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin:0;
+    padding: 21px;
+    background-color: #faf9f8;
+    border-top: solid 1px black;
+    border-bottom: solid 1px black;
+}
 
+.linklist li a{
+    height: 36px;
+    width: 102px;
+    font-size: 24px;
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif
+}
+article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 55px 0 95px;
+}
+
+.article-block {
+    width: 700px;
+}
+
+h1 {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-size: 42px;
+}
+
+
+h2 {
+    font-size: 34px;
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+}
+
+p {
+    font-size: 21px;
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif
+}
+
+code {
+    color:rgba(0,0,0,0.84);
+    font-family: "Courier New", monospace;
+}
+
+.linklist li a:hover{
+    text-decoration: underline;
+    cursor: url('static/images/cursor_0.5x.png'), pointer;
+}
+
+
+nav img {
+    margin-left: 38px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 97px;
+    height: 64px;
+    box-sizing: border-box;
+}
 
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+
+    .article-block {
+        width: 520px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .mobile-hidden {
+        display: none;
+    }
+
+    .linklist {
+        flex-direction: column;
+        gap: 10px;
+    }
+
 }
