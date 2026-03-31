@@ -14,8 +14,86 @@ body {
     color: rgba(0, 0, 0, 0.84);
 }
 
+.site-header {
+    border-bottom: 1px solid #d8d8d8;
+    background-color: #ffffff;
+}
+
+.site-header__inner {
+    width: 800px;
+    margin: 0 auto;
+    padding: 4px 0 5px;
+    display: flex;
+    align-items: flex-end;
+    gap: 48px;
+}
+
+.site-header__logo {
+    flex: 0 0 auto;
+    display: block;
+    width: 97px;
+    text-decoration: none;
+}
+
+.site-header__logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.site-nav {
+    flex: 1 1 auto;
+}
+
+.site-nav__list {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin: 0;
+    padding: 0 0 11px;
+    list-style: none;
+}
+
+.site-nav__item {
+    flex: 0 0 auto;
+}
+
+.site-nav__link {
+    display: inline-block;
+    position: relative;
+    color: #333333;
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-size: 24px;
+    line-height: 36px;
+    text-decoration: none;
+}
+
+.site-nav__link::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -11px;
+    left: 0;
+    height: 2px;
+    background-color: #000000;
+    opacity: 0;
+}
+
+.site-nav__link:hover::after,
+.site-nav__link:focus-visible::after {
+    opacity: 1;
+}
+
+.site-nav__link--active {
+    color: #d0021b;
+}
+
+.site-nav__link--active::after {
+    display: none;
+}
+
 .page {
-    padding: 13px 0 48px;
+    padding: 29px 0 48px;
 }
 
 .article {
@@ -104,11 +182,41 @@ code {
 
 
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+    .site-header {
+        border-bottom: none;
+    }
+
+    .site-header__inner {
+        width: auto;
+        margin: 0;
+        padding: 8px 20px 0;
+        display: block;
+    }
+
+    .site-header__logo {
+        width: 101px;
+    }
+
+    .site-nav__list {
+        display: block;
+        padding: 30px 0 0;
+    }
+
+    .site-nav__item + .site-nav__item {
+        margin-top: 20px;
+    }
+
+    .site-nav__link {
+        font-size: 20px;
+        line-height: 25px;
+    }
+
+    .site-nav__link::after {
+        bottom: -6px;
+    }
+
     .page {
-        padding: 24px 0 32px;
+        padding: 36px 0 32px;
     }
 
     .article {
