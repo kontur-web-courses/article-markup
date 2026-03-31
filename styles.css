@@ -1,8 +1,156 @@
-/* Тут пиши основные стили */
+body {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    margin: 0;
+}
+
+p {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif
+}
+
+.logo {
+    width: 97px;
+    height: 64px;
+    margin: 10px 38px 10px;
+}
+
+.header {
+    background-color: #f3eeee;
+    padding: 10px 0;
+    text-align: left;
+    font-size: 20px;
+    list-style-type: none;
+    border: 1px solid black;
+}
+.header li {
+    display: inline-block;
+    margin: 0;
+}
+.header li + li {
+    margin-left: 30px;
+}
+.header li:hover{
+    text-decoration: underline;
+}
+.header .active {
+    color: red;
+}
+.header li a {
+    text-decoration: none;
+    color: black;
+}
+
+.container code {
+    font-family: "Courier New", monospace;
+    background-color: #f2f2f2;
+}
+
+.container {
+    margin: 55px 360px 45px 360px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.container h1 {
+    font-size: 42px;
+    color: rgba(0, 0, 0, 0.84);
+    text-align: left;
+    line-height: 44px;
+
+    margin: 0px;
+    padding-bottom: 10px;
+}
+
+.container h2 {
+    font-size: 34px;
+    color: rgba(0, 0, 0, 0.84);
+    text-align: left;
+    line-height: 39px;
+
+    margin: 0px;
+    padding-bottom: 10px;
+}
+
+.container p {
+    font-size: 21px;
+    color: rgba(0, 0, 0, 0.84);
+    text-align: left;
+    line-height: 33px;
+
+    margin: 0px;
+    padding-bottom: 55px;
+}
+
+.container img {
+    max-width: 100%;
+}
 
 
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+    .header {
+        padding: 0;
+        font-size: 20px;
+        width: 100%;
+        list-style-type: none;
+        box-sizing: border-box;
+    }
+
+    .header li {
+        display: block;
+        margin: 10px;
+    }
+
+    .header li + li {
+        margin-left: 10px;
+    }
+
+    .header li:hover {
+        text-decoration: underline;
+    }
+
+    .header .active {
+        color: red;
+    }
+
+    .header li a {
+        text-decoration: none;
+        color: black;
+    }
+
+    .container {
+        margin: 20px 20px 20px 20px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .container h1 {
+        font-size: 26px;
+        color: rgba(0, 0, 0, 0.84);
+        text-align: left;
+        line-height: 28px;
+
+        margin: 0px;
+        padding-bottom: 20px;
+    }
+
+    .container h2 {
+        font-size: 22px;
+        color: rgba(0, 0, 0, 0.84);
+        text-align: left;
+        line-height: 39px;
+
+        margin: 0px;
+        padding-bottom: 6px;
+    }
+
+    .container p {
+        font-size: 18px;
+        color: rgba(0, 0, 0, 0.84);
+        text-align: left;
+        line-height: 22px;
+
+        margin: 0px;
+        padding-bottom: 25px;
+    }
 }
