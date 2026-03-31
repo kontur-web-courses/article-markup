@@ -189,7 +189,8 @@ code {
     }
 
     .site-header__inner {
-        width: auto;
+        width: 100%;
+        box-sizing: border-box;
         margin: 0;
         padding: 8px 20px 0;
         display: block;
@@ -222,7 +223,8 @@ code {
     }
 
     .article {
-        width: auto;
+        width: 100%;
+        box-sizing: border-box;
         padding: 0 20px;
     }
 
@@ -231,7 +233,7 @@ code {
     .article-header p,
     .article-section p,
     .article-figure {
-        max-width: none;
+        max-width: 100%;
         width: 100%;
     }
 
@@ -263,8 +265,22 @@ code {
         margin-top: 32px;
     }
 
+
+    .article-figure img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
     .article-figure-first + p,
     .article-figure-second + p {
         margin-top: 32px;
+    }
+    .article-figure-second + p {
+        margin-top: 0;
+    }
+
+    .article-figure-second {
+        display: none;
     }
 }
