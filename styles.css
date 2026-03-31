@@ -1,8 +1,155 @@
 /* Тут пиши основные стили */
+/* Добавьте это правило */
+header {
+    display: block;
+    width: 100%;
+}
+
+header {
+    align-self: stretch;
+    width: 100%;
+}
+.blog {
+    color: #cd001f;
+}
+html, body {
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.body {
+    width: 700px;
+    margin: 0 auto;
+    gap: 55px;
+
+}
+nav {
+    x:0;
+    background-color: #efeeed;
+    border: 1px black solid;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: inline-block;
+    font-weight: 1;
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-size:24px;
+    color:#333333;
+    text-align:left;
+    line-height:36px;
+    margin: 10px 30px;
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: url("responsive-design/E8E9A56B-53B7-494E-BE52-747EE607EC62/5301AFFB-CEE8-43FC-8F06-FB9785DF6E4A@3x.png"), pointer;
+}
+
+a:visited {
+    color:#d0021b;
+}
+
+header img {
+    width:97px;
+    height:64px;
+    x:-274px;
+    y:-292px;
+    margin:10px 38px;
+}
 
 
+h1 {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-size:42px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:44px;
+}
+
+h2 {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-size:34px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:39px;
+    align-self: flex-start
+}
+
+p {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+    font-size:21px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:33px;
+}
+
+img {
+    width: 700px;
+}
+
+header {
+    display: inline-block;
+}
+
+code{
+    font-family: "Courier New", monospace;
+    background-color: lightgray;
+
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+
+    nav{
+        padding: 0;
+        margin: 0;
+        justify-content: flex-start;
+        display: flex;
+    }
+
+    li {
+        display: block;
+        margin: 10px 0;
+        font-size:20px;
+        line-height:25px;
+
+
+    }
+
+    .body{
+        padding: 20px;
+    }
+
+    h1 {
+        font-size:26px;
+        line-height:28px;
+    }
+    h2 {
+        font-size:26px;
+        line-height:28px;
+    }
+    p{
+        font-size:18px;
+        line-height:22px;
+    }
+
+    header img {
+        width:101px;
+    }
+
+    img {
+        width: 520px;
+    }
 }
