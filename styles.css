@@ -38,9 +38,19 @@
 @media (max-width: 800px) {
     .menu{
         flex-direction: column;
-        gap:10px
+        gap:10px;
+        padding: 10px 20px;
     }
     .logo{
         margin-left:20px;
     }
+    .menuItem{
+        font-size:20px;
+        line-height:25px;
+    }
+    .currentMenuItem{
+        font-size:20px;
+        line-height:25px;
+    }
+
 }
