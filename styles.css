@@ -1,6 +1,30 @@
-/* Тут пиши основные стили */
+main {
+    width: 510px;
+    align-items: center;
+    margin: auto;
+}
 
+.code {
+    background-color: #f2f2f2;
+    font-family: "Courier New", monospace;
+}
 
+h1, h2 {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    line-height: 1;
+}
+
+p {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.main_image {
+    width: 490px;
+}
 @media (max-width: 800px) {
 /* Тут пиши стили для мобилки.
     Стили применятся только когда страничка будет ≤800px шириной
