@@ -36,7 +36,11 @@
 
 
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+    .menu{
+        flex-direction: column;
+        gap:10px
+    }
+    .logo{
+        margin-left:20px;
+    }
 }
