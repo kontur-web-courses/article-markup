@@ -1,8 +1,160 @@
-/* Тут пиши основные стили */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: rgba(0, 0, 0, 0.84);
+}
+
+.page {
+    padding: 13px 0 48px;
+}
+
+.article {
+    width: 800px;
+    margin: 0 auto;
+    padding-left: 50px;
+}
+
+.article-header h1,
+.article-section h2 {
+    margin: 0;
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: normal;
+}
+
+.article-header h1 {
+    max-width: 700px;
+    font-size: 42px;
+    line-height: 44px;
+}
+
+.article-section h2 {
+    max-width: 700px;
+    font-size: 34px;
+    line-height: 39px;
+}
+
+.article-header p,
+.article-section p {
+    max-width: 700px;
+    margin: 0;
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+    font-size: 21px;
+    line-height: 33px;
+}
+
+.article-header p + p,
+.article-section p + p {
+    margin-top: 33px;
+}
+
+.article-header {
+    padding-top: 1px;
+}
+
+.article-header p:first-of-type {
+    margin-top: 54px;
+}
+
+.article-section {
+    margin-top: 55px;
+}
+
+.article-section h2 + p {
+    margin-top: 10px;
+}
+
+.article-figure {
+    width: 700px;
+    margin: 43px 0 0;
+}
+
+.article-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.article-figure-first + p {
+    margin-top: 37px;
+}
+
+.article-figure-second {
+    margin-top: 54px;
+}
+
+.article-figure-second + p {
+    margin-top: 37px;
+}
+
+code {
+    font-family: "Courier New", monospace;
+    font-size: 0.95em;
+}
 
 
 @media (max-width: 800px) {
 /* Тут пиши стили для мобилки.
     Стили применятся только когда страничка будет ≤800px шириной
  */
+    .page {
+        padding: 24px 0 32px;
+    }
+
+    .article {
+        width: auto;
+        padding: 0 20px;
+    }
+
+    .article-header h1,
+    .article-section h2,
+    .article-header p,
+    .article-section p,
+    .article-figure {
+        max-width: none;
+        width: 100%;
+    }
+
+    .article-header h1 {
+        font-size: 34px;
+        line-height: 38px;
+    }
+
+    .article-section h2 {
+        font-size: 28px;
+        line-height: 33px;
+    }
+
+    .article-header p,
+    .article-section p {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .article-header p:first-of-type {
+        margin-top: 32px;
+    }
+
+    .article-section {
+        margin-top: 40px;
+    }
+
+    .article-figure {
+        margin-top: 32px;
+    }
+
+    .article-figure-first + p,
+    .article-figure-second + p {
+        margin-top: 32px;
+    }
 }
