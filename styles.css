@@ -1,8 +1,147 @@
 /* Тут пиши основные стили */
+* {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 0;
+}
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Geneva, Arial, sans-serif;
+}
+
+main {
+    width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.logo {
+    width: 97px;
+    height: 64px;
+    margin-left: 38px;
+    margin-top: 10px;
+    margin-bottom: 11px;
+}
+
+nav {
+    background-color: #faf8f9;
+    height: fit-content;
+    padding: 20px;
+    align-content: center;
+    border: solid 1px #808080;
+}
+h1 {
+    font-size: 42px;
+    padding-right: 2px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:44px;
+    margin-top: 25px;
+}
+
+p {
+    font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+    font-size: 21px;
+    color:rgba(0,0,0,0.84);
+    text-align:left;
+    line-height:33px;
+}
+
+.code {
+    font-family: "Courier New", monospace;
+    background-color: #f0f0f0;
+}
+nav a {
+    font-family: LucidaGrande;
+    font-size: 24px;
+    color: #333333;
+    text-align: left;
+    line-height: 36px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    cursor: url("./responsive-design/2744EFD6-B878-4DCB-B0D5-526F1B233733/9E1721B2-E123-44D1-BBA7-88E713A6A184@1x.png"), auto;
+}
+
+.active {
+    color: #d0021b;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.nav-list {
+    list-style: none;
+    margin-left: 38px;
+}
+
+.nav-list li {
+    display: inline-block;
+    margin-right: 30px;
+}
+
+.nav-list li:last-child {
+    margin-right: 0;
+}
 
 @media (max-width: 800px) {
-/* Тут пиши стили для мобилки.
-    Стили применятся только когда страничка будет ≤800px шириной
- */
+    .logo {
+        width: 101px;
+        height: 64px;
+        margin-left: 20px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .nav-list {
+        margin-left: 20px;
+    }
+
+    .nav-list li {
+        display: block;
+        margin: 0 0 10px;
+        font-size: 20px;
+    }
+
+    .nav-list li:last-child {
+        margin-bottom: 0;
+    }
+
+    nav a:hover {
+        curson: url("./responsive-design/2744EFD6-B878-4DCB-B0D5-526F1B233733/9E1721B2-E123-44D1-BBA7-88E713A6A184@0.5x.png"), auto;
+    }
+
+    main {
+        width: fit-content;
+        padding: 12px;
+    }
+
+    p, .code, nav a {
+        font-size: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+        line-height: 26px;
+    }
+
+    .nav-list {
+        margin-left: 20px;
+    }
+
+    .nav-list li {
+        margin-right: 15px;
+    }
+
+    .logo {
+        margin-left: 20px;
+    }
+
+    main img {
+        max-width: 100%;
+        height: auto;
+    }
 }
