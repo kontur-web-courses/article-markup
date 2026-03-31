@@ -74,6 +74,10 @@
     margin: 43px auto 37px;
 
 }
+code{
+    background-color: #f2f2f2;
+
+}
 
 @media (max-width: 800px) {
     .menu{
@@ -91,6 +95,32 @@
     .currentMenuItem{
         font-size:20px;
         line-height:25px;
+    }
+    .text1{
+        width: 90%;
+        font-size:26px;
+        color:rgba(0,0,0,0.84);
+        text-align:left;
+        line-height:28px;
+    }
+
+    .text2{
+        width: 90%;
+        font-size:18px;
+        color:rgba(0,0,0,0.84);
+        text-align:left;
+        line-height:22px;
+    }
+    .text3{
+        width: 90%;
+        font-size:22px;
+        color:rgba(0,0,0,0.84);
+        text-align:left;
+        line-height:39px;
+    }
+
+    .img{
+        width: 90%;
     }
 
 }
